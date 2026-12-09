@@ -1,0 +1,15 @@
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Send matt brass 3D renders to Helena Brandt | Sofia Reyes | In 3 days (3 days remaining from Sofia's 5-day commitment made 2 days ago) |
+| Confirm exact number of glass globes (1,500 or 1,800) to Aiko Nguyen for carrier booking | You (Project Manager) | Within 4 days (4 days remaining from Aiko's 6-day deadline given 2 days ago) |
+| Send short, clear AUBE status update (progress, risks, recommendations) to Marek Nowak before the management committee | You (Project Manager) | Within 2 days, before 9:00 AM (committee is 2 days from today, 3 days from yesterday) |
+| Reply to Helena Brandt with a firm answer on quantities (1,500 for launch + 300 one week post-launch) and schedule a call | You (Project Manager) | Immediately / within the next few days |
+| Reply to Sofia Reyes with the packaging file deadline and confirm whether Helena Brandt needs to approve the new logo packaging before printing | You (Project Manager) | Today / ASAP |
+| Update AUBE packaging files with Bazar Betelgeuse's new logo per brand guidelines | Sofia Reyes | Before printing (pending deadline confirmation from PM; Bazar Betelgeuse launches new logo in 10 days) |
+| Produce 3 prototypes in matt brass finish | Thomas Petit | In 9 days (9 days remaining from Thomas's 10-day estimate given yesterday) |
+| Deliver 1,500 glass globes to Light City site | Kofi Mensah (Santraginus Glass) | In 21 days (21 days remaining from Kofi's 23-day estimate given 2 days ago) |
+| Deliver 300 additional glass globes to Light City site (if client approves split delivery) | Kofi Mensah (Santraginus Glass) | In 28 days (1 week after the first 1,500 globes delivery) |
+| Assemble the 1,500 AUBE lamps (2 weeks required) | Thomas Petit | In 35 days (2 weeks after globe delivery on Day 21) |
+| Transport the 1,500 AUBE lamps to Bazar Betelgeuse warehouses (3 days required) | Aiko Nguyen | In 38 days (3 days after assembly completes on Day 35) |
+| Assemble and deliver the 300 additional AUBE lamps (if client approves split delivery) | Thomas Petit & Aiko Nguyen | In 49 days (1 week after the initial launch date) |
+| Official AUBE range launch across 35 Bazar Betelgeuse shops | Bazar Betelgeuse / Lumio | In 42 days (42 days remaining from Helena's 45-day non-negotiable launch date stated 3 days ago) |
